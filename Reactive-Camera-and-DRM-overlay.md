@@ -23,7 +23,7 @@ This project motivates a deep understanding of zero-copy DMA-BUF memory manageme
 # Target Build System
 
 The target build system for this project is Yocto.
-Hardware Platform
+# Hardware Platform
 
 This project utilizes the following hardware, all of which are well-supported in the mainline Linux kernel and Yocto ecosystems:
 
