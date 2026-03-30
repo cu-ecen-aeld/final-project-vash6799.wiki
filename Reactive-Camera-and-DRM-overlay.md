@@ -44,7 +44,7 @@ We want to make use of the following content from previous assignments:
 
 C Concurrency: Applying the pthreads, mutexes, and semaphores concepts utilized in earlier assignments to ensure safe memory access between the high-frequency IIO polling thread and the lower-frequency V4L2/DRM video thread.
 
-Previously Discussed Course Content
+#### Previously Discussed Course Content
 
 This project directly applies the following core concepts discussed in the course lectures:
 
@@ -52,7 +52,7 @@ Kernel Module Compilation: Utilizing .bbappend files in Yocto to patch, recompil
 
 User-Space vs. Kernel-Space Boundaries: Utilizing standard file descriptors and ioctl() calls to securely pass data across the boundary.
 
-New Content
+#### New Content
 
 This project introduces significant new content and kernel subsystems not explicitly covered in standard coursework:
 
