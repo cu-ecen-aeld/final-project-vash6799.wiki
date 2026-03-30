@@ -12,10 +12,10 @@ Output (DRM/KMS): The telemetry data is routed to a custom secondary DRM plane v
 Input (V4L2): The same telemetry data triggers a custom V4L2 subdevice control (V4L2_CID_USER_CUSTOM_BASE), altering the physical camera sensor's hardware registers on the fly (e.g., triggering hardware image flips or test patterns based on physical orientation).
 
 This project motivates a deep understanding of zero-copy DMA-BUF memory management, kernel driver modification, and multi-threaded synchronization in C.
-### Architecture Diagram
+# Architecture Diagram
 
-### Below is the hardware and software pipeline architecture for the project.
-#### Target Build System
+# Below is the hardware and software pipeline architecture for the project.
+# Target Build System
 
 The target build system for this project is Yocto.
 Hardware Platform
@@ -28,7 +28,7 @@ Camera Sensor: Raspberry Pi Camera Module V2 (IMX219) (Supported via mainline im
 
 IMU Sensor: SparkFun 9DoF Qwiic (ICM-20948) (Supported via mainline inv_icm20948 IIO driver).
 
-### Open Source Projects
+# Open Source Projects
 
 Aside from the base Yocto/Poky build system and the Linux kernel itself, we intend to utilize the following open-source utilities for debugging and pipeline testing:
 
@@ -38,13 +38,13 @@ libdrm (modetest): Used for testing DRM plane allocation and standard buffer ren
 
 i2c-tools (i2cdetect): Used for verifying the physical presence of the IMX219 and ICM-20948 on the I2C bus. ()
 
-### Previous Assignment Content
+# Previous Assignment Content
 
 We want to make use of the following content from previous assignments:
 
 C Concurrency: Applying the pthreads, mutexes, and semaphores concepts utilized in earlier assignments to ensure safe memory access between the high-frequency IIO polling thread and the lower-frequency V4L2/DRM video thread.
 
-#### Previously Discussed Course Content
+# Previously Discussed Course Content
 
 This project directly applies the following core concepts discussed in the course lectures:
 
@@ -52,7 +52,7 @@ Kernel Module Compilation: Utilizing .bbappend files in Yocto to patch, recompil
 
 User-Space vs. Kernel-Space Boundaries: Utilizing standard file descriptors and ioctl() calls to securely pass data across the boundary.
 
-#### New Content
+# New Content
 
 This project introduces significant new content and kernel subsystems not explicitly covered in standard coursework:
 
@@ -62,11 +62,11 @@ DRM/KMS Pipeline Customization: Navigating the vc4 driver to allocate secondary 
 
 The IIO (Industrial I/O) Subsystem: Moving beyond raw I2C bit-banging to utilize the kernel's dedicated IIO framework for extracting precise, timestamped IMU data.
 
-### Shared Material / Other Courses
+# Shared Material / Other Courses
 
 This project is not being used with another course.
 
-### Source Code Organization
+# Source Code Organization
 
 
 Dhigvijay's Repo (The Build System & Kernel Patches): This repository contains our custom Yocto layer, custom image recipes, and the specific kernel patches required for the vc4 and imx219 modifications.
