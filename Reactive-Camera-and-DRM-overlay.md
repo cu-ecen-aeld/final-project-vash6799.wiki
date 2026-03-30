@@ -42,7 +42,7 @@ i2c-tools (i2cdetect): Used for verifying the physical presence of the IMX219 an
 
 We want to make use of the following content from previous assignments:
 
-    C Concurrency: Applying the pthreads, mutexes, and semaphores concepts utilized in earlier assignments to ensure safe memory access between the high-frequency IIO polling thread and the lower-frequency V4L2/DRM video thread.
+C Concurrency: Applying the pthreads, mutexes, and semaphores concepts utilized in earlier assignments to ensure safe memory access between the high-frequency IIO polling thread and the lower-frequency V4L2/DRM video thread.
 
 Previously Discussed Course Content
 
