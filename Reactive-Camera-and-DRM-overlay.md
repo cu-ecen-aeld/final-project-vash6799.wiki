@@ -14,7 +14,7 @@ Input (V4L2): The same telemetry data triggers a custom V4L2 subdevice control (
 This project motivates a deep understanding of zero-copy DMA-BUF memory management, kernel driver modification, and multi-threaded synchronization in C.
 # Architecture Diagram
 
-<img width="1536" height="2816" alt="Image_yd5h9pyd5h9pyd5h" src="https://github.com/user-attachments/assets/663da24a-d9f3-49d4-8969-ee82b4ff47df" />
+<img width="704" height="384" alt="Image_yd5h9pyd5h9pyd5h" src="https://github.com/user-attachments/assets/663da24a-d9f3-49d4-8969-ee82b4ff47df" />
 
 
 
