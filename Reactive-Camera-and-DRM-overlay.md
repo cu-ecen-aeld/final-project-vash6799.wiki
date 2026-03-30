@@ -86,6 +86,17 @@ Team Members & Roles
 
         Role: Input & Hardware Specialist. Responsible for integrating the ICM-20948 via the IIO subsystem, patching the imx219 V4L2 driver with custom controls, and developing the multi-threaded C orchestrator application.
 
+
+
+Sprint | Estimated Timeframe | Core Focus & Objectives | Status | Mapped Deliverables
+-- | -- | -- | -- | --
+Sprint 1 | Week 1 - 1.5 | Infrastructure & Hardware Validation: Establish the Yocto baseline and prove all physical hardware (Camera & IMU) communicates securely with the mainline kernel. | In Progress | • Base Yocto Build & SSH• meta-custom-bsp Skeleton• Wire & Validate ICM-20948 (IIO)• Validate IMX219 (V4L2)
+Sprint 2 | Week 1.5 - 3 | Core Subsystems (DRM & C Orchestrator): Allocate the custom display layer and build the multi-threaded C application skeleton to handle safe memory concurrency. | To Do | • DRM Secondary Telemetry Plane• DRM Custom IOCTL• C Orchestrator pthreads Setup• IIO Polling & Struct Packing
+Sprint 3 | Week 3 - 4 | V4L2 Modification & Final Integration: Hack the camera driver, merge the data paths, and test the closed-loop reaction to physical hardware triggers. | To Do | • Enable Embedded Metadata• Implement Custom V4L2 CID• Orchestrator Reactive Logic• System Stress Test & Debugging
+
+
+
+
 Schedule Link
 
 You can find our project schedule and progress here:
