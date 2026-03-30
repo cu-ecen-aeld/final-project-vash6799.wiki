@@ -102,5 +102,4 @@ Schedule Link
 
 You can find our project schedule and progress here:
 
-Project Schedule: [https://github.com/users/vash6799/projects/1]
-Link: https://github.com/cu-ecen-aeld/final-project-dhmo9873
+Project Schedule: https://github.com/users/vash6799/projects/1
