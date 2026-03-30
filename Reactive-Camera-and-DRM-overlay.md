@@ -71,11 +71,11 @@ This project is not being used with another course.
 
 Dhigvijay's Repo (The Build System & Kernel Patches): This repository contains our custom Yocto layer, custom image recipes, and the specific kernel patches required for the vc4 and imx219 modifications.
 
-Link: [https://github.com/cu-ecen-aeld/final-project-dhmo9873]
+Link: https://github.com/cu-ecen-aeld/final-project-dhmo9873
 
 Varun's Repo (The User-Space Orchestrator): This repository contains the multi-threaded C application responsible for IIO polling, V4L2 buffer management, and DRM IOCTL communication.
 
-Link: [https://github.com/cu-ecen-aeld/final-project-vash6799]
+Link: https://github.com/cu-ecen-aeld/final-project-vash6799
 
 Team Members & Roles
 
