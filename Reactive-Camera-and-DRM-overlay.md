@@ -1,7 +1,7 @@
 Welcome to the final-project-vash6799 wiki!
 
-Project Overview: The "Reactive" Camera & Telemetry Overlay Pipeline
-Project Goals and Motivation
+# Project Overview: The "Reactive" Camera & Telemetry Overlay Pipeline
+## Project Goals and Motivation
 
 The goal of this project is to build a "Reactive" Closed-Loop Camera Pipeline at the kernel level. Traditional embedded systems often treat input sensors and output displays as entirely separate entities managed in user-space. This project seeks to bridge that gap by modifying core Linux kernel subsystems to allow hardware-level interaction.
 
