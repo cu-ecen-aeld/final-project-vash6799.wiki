@@ -7,7 +7,7 @@ Reactive Camera and DRM Overlay Pipeline.
 
 # Video
 
-See [TODO: insert Google Drive link after recording]
+See (https://drive.google.com/file/d/1z-GgzUA_1wRhyu3CXHaIh2a0Qu36Kg8b/view?usp=sharing)]
 
 # Video Outline
 
