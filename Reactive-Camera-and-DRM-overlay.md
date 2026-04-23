@@ -112,3 +112,8 @@ Schedule Link
 You can find our project schedule and progress here:
 
 Project Schedule: https://github.com/users/vash6799/projects/1
+
+## Student Video Demos
+
+* [Varun's Final Project Video](https://github.com/cu-ecen-aeld/final-project-vash6799/wiki/Varun's-Final-Project-Video)
+* [Dhigvijay's Final Project Video](https://github.com/cu-ecen-aeld/final-project-dhmo9873/wiki/Dhigvijay's-Final-Project-Video)
